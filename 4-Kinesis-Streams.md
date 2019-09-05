@@ -1,0 +1,3 @@
+There are 2 main streams in the pipeline: the Kinesis stream from the collector to enricher and the Kinesis stream from the enricher service to S3. In addition there's a 3rd stream for bad data, __stream-bad-data-to-s3-us-west-2-prod__, which puts bad data into its own bucket. Each datum is a serialized thrift object, split across multiple kinesis "shards" which manage the data and scale with the throughput of data, and on the other end consumers analyze the stream bit by bit. This is important, since consumption means you have to eventually consolidate the data; either in a database or with a map reduce.
+
+Further documentation on Kinesis streams can be found [here](https://docs.aws.amazon.com/streams/latest/dev/introduction.html).
