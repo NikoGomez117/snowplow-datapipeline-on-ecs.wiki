@@ -1,0 +1,3 @@
+The Enricher Service spins up docker containers which scale up at 60% cpu load. In each container runs a Enricher (documentation [here](https://github.com/snowplow/snowplow/wiki/Stream-Enrich)) which applies transformations on the data such as ip masking and adding geo location, then writes the enriched data into a kinesis stream leading to S3.
+
+You can find the service, along with all other services in the pipeline, within the main ECS cluster in the AWS Console.
