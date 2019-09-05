@@ -1,0 +1,1 @@
+With elastic search, we can monitor the bad data stream and identify errors in real time. The service can be accessed through Kibana.
