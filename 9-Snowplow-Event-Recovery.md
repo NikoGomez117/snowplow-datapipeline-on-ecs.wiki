@@ -1,0 +1,1 @@
+After the RS load step, the EMR runs event recovery which can be used to recover data from the loss of data due to bad schemes or poor formulation by the trackers. Documentation on its implementation can be found [here](https://github.com/snowplow/snowplow/wiki/Snowplow-Event-Recovery).
