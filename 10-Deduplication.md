@@ -1,0 +1,1 @@
+The de-duplication job is not actually run by the pipeline manager but should be automated by something like a Jenkins job running sql commands. 
