@@ -1,0 +1,3 @@
+The final computation step in the pipeline is the scheduled task which spins up docker a container every 10 minutes which in turn provisions an Amazon Elastic MapReduce Cluster to load data from our S3 bucket into a Redshift database (documentation [here](https://docs.snowplowanalytics.com/projects/dataflow-runner/0.3.0/)).
+
+You can find this task, along with all other services in the pipeline, within the main ECS cluster in the AWS Console. However, you'll have to look specifically for a scheduled task rather than a normal service.
