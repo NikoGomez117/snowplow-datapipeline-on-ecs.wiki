@@ -1,0 +1,1 @@
+The Elastic Load Balancer (ELB) takes inbound traffic from your public endpoint and distributes it between collection tasks.
